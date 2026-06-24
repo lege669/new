@@ -1,0 +1,6 @@
+{
+  "name": "Legese Tsegaye Portfolio",
+  "description": "Legese Tsegaye's professional IT portfolio, offering services in full-stack web, IoT, networking, and system administration.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
